@@ -14,8 +14,8 @@ The git config command can be used to change your Git configuration, including y
 
 To set your username for a specific repository, enter the following command in the root folder of your repository:
 
-```Shell
-git config user.name "Srimaan Yarram"
+```Command-line
+``` command git config user.name "Srimaan Yarram"
 # Set a new name
 git config user.name
 # Verify the setting
