@@ -38,7 +38,7 @@ git config --global user.name "Srimaan Yarram"
 git config --global color.ui auto
 
 
-
+git log
 
 Git Trouble shootings
 
