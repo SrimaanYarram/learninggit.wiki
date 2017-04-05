@@ -37,6 +37,8 @@ git config --global user.name "Srimaan Yarram"
 
 git config --global color.ui auto
 
+http://nuclearsquid.com/writings/git-tricks-tips-workflows/
+
 
 git log
 
