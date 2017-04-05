@@ -18,7 +18,8 @@ To set your username for a specific repository, enter the following command in t
     # Set a new name
     git config user.name
     # Verify the setting
-    Billy Everyteen ```
+    Billy Everyteen
+```
 
 git config user.name "Srimaan Yarram"
 
