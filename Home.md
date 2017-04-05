@@ -1,9 +1,10 @@
-Learning Git & Git Tutorial
+# Learning Git & Git Tutorial
 
-Commands - Description
+Getting Started
 
 **Initializing a Repository in an Existing Directory**
-git init : This creates a new subdirectory named .git that contains all of your necessary repository files – a Git repository skeleton.
+
+`_git init :_` This creates a new subdirectory named .git that contains all of your necessary repository files – a Git repository skeleton.
 
 git config user.name 
 
