@@ -4,9 +4,13 @@ Getting Started
 
 **Initializing a Repository in an Existing Directory**
 
-`git init`: This creates a new subdirectory named .git that contains all of your necessary repository files – a Git repository skeleton.
+`$ git init` : This creates a new subdirectory named .git that contains all of your necessary repository files – a Git repository skeleton.
 
-git config user.name 
+`$ git add *.c`
+`$ git add LICENSE`
+`$ git commit -m 'initial project version'`
+
+git config user.name : 
 
 git config user.name "Srimaan Yarram"
 
