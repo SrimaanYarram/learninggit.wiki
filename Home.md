@@ -6,30 +6,30 @@ Getting Started
 
 `$ git init` : This creates a new subdirectory named .git that contains all of your necessary repository files – a Git repository skeleton.
 
-`$ git add *.c`
-`$ git add LICENSE`
-`$ git commit -m 'initial project version'`
+```$ git add *.c`
+$ git add LICENSE`
+$ git commit -m 'initial project version'```
+
+**Config**
 
 The git config command can be used to change your Git configuration, including your username. 
 
 To set your username for a specific repository, enter the following command in the root folder of your repository:
 
 ```Command-line
-git config user.name "Srimaan Yarram" 
-# Set a new name 
-git config user.name
-# Verify the setting 
+git config user.name "Srimaan Yarram" --> Set a new name 
+git config user.name --> Verify the setting 
 Srimaan Yarram 
 ```
 
-git config user.name "Srimaan Yarram"
+
 
 git config --global user.name
 
 git config --global user.name "Srimaan Yarram"
 
 
-
+git config --global color.ui auto
 
 
 
